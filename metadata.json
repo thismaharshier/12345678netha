@@ -1,0 +1,6 @@
+{
+  "name": "Maharshi Portfolio",
+  "description": "Personal portfolio website of Kairamkond Maharshi Netha — B.Tech CSE (AI & ML) student at IARE, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
